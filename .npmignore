@@ -1,0 +1,28 @@
+# 开发文件
+.gitignore
+.cursorindexingignore
+
+# 文档文件（README.md 和 LICENSE 会包含在包中）
+CHANGELOG.md
+STRUCTURE.md
+SUMMARY.md
+SUPPORTED_PROJECTS.md
+USAGE.md
+
+# 示例文件
+examples/
+
+# 测试文件
+test/
+tests/
+*.test.js
+*.spec.js
+
+# 开发工具
+.vscode/
+.idea/
+*.log
+.DS_Store
+
+# 配置文件
+.well-known/
