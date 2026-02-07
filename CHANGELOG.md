@@ -1,5 +1,24 @@
 # 更新日志
 
+## [1.0.2] - 2025-02-07
+
+### 新增功能
+
+- ✨ 添加 TypeScript 类型声明文件（.d.ts）
+  - `src/index.d.ts` - 核心 API 类型定义
+  - `vite-plugin.d.ts` - Vite 插件类型定义
+  - `webpack-plugin.d.ts` - Webpack 插件类型定义
+  - `rollup-plugin.d.ts` - Rollup 插件类型定义
+  - `next-plugin.d.ts` - Next.js 插件类型定义
+- 📦 更新 package.json 添加 types 字段和 exports 类型支持
+- 🔧 完善类型定义，支持 TypeScript 项目使用
+
+### 改进
+
+- ✅ 解决 TypeScript 项目中的类型错误
+- ✅ 提供完整的类型提示和自动补全
+- ✅ 支持所有插件的类型检查
+
 ## [1.0.1] - 2025-02-07
 
 ### 改进

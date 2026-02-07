@@ -1,17 +1,33 @@
 {
   "name": "devtools-workspace",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Chrome DevTools Automatic Workspace Folders - 自动创建 DevTools 工作区配置文件，支持所有项目类型（Vite、Webpack、Rollup、Next.js、React、Vue等）",
   "main": "src/index.js",
+  "types": "src/index.d.ts",
   "bin": {
     "devtools-workspace": "bin/devtools-workspace.js"
   },
   "exports": {
-    ".": "./src/index.js",
-    "./vite-plugin": "./vite-plugin.js",
-    "./webpack-plugin": "./webpack-plugin.js",
-    "./rollup-plugin": "./rollup-plugin.js",
-    "./next-plugin": "./next-plugin.js"
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./vite-plugin": {
+      "types": "./vite-plugin.d.ts",
+      "default": "./vite-plugin.js"
+    },
+    "./webpack-plugin": {
+      "types": "./webpack-plugin.d.ts",
+      "default": "./webpack-plugin.js"
+    },
+    "./rollup-plugin": {
+      "types": "./rollup-plugin.d.ts",
+      "default": "./rollup-plugin.js"
+    },
+    "./next-plugin": {
+      "types": "./next-plugin.d.ts",
+      "default": "./next-plugin.js"
+    }
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -74,9 +90,13 @@
     "src",
     "bin",
     "vite-plugin.js",
+    "vite-plugin.d.ts",
     "webpack-plugin.js",
+    "webpack-plugin.d.ts",
     "rollup-plugin.js",
+    "rollup-plugin.d.ts",
     "next-plugin.js",
+    "next-plugin.d.ts",
     "README.md",
     "LICENSE"
   ]
